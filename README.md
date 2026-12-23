@@ -10,6 +10,8 @@ Everything runs offline by default against a deterministic scripted provider.
 > Status: v0.1, a portfolio/learning project. It is not used in production and has no
 > external users. See [Limitations](#limitations).
 
+**Agent skill available on Agensi**, with a tested local helper and examples. Get the [individual skill](https://www.agensi.io/skills/agentflow-agent-design-and-test-harness) or all four in the [Developer Workflow Pack ($29)](https://www.agensi.io/bundles/developer-workflow-pack-4-skills).
+
 <p align="center">
   <img src="docs/demo.svg" width="880" alt="agentflow run: RAG answer + ticket triage with tool calls">
 </p>
